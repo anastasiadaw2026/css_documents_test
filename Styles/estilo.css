@@ -1,0 +1,82 @@
+*{
+    font-family: 'montserrat';
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 18px #fffcdc;
+    /*-webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;*/
+}
+
+body{
+    background-image: url("../IMG/bolas_fondo_sin_marca.jpg");
+}
+
+.informacion{
+
+    text-align: right;
+    width: 40%;
+
+    margin-bottom: 50px;
+    margin-right: 70px;
+    margin-top: 210px;
+    margin-left: auto;
+}
+
+span{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+h1{
+    font-size: 36px;
+    
+    
+}
+
+p{
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.855);
+}
+
+button{
+    background-color: rgb(244, 215, 1);
+    border: 0px solid rgb(0, 0, 0);
+    color: rgb(8, 0, 0);
+    text-shadow: none;
+    padding: 8px 26px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+
+#logo{
+    float: left;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 50px;
+    margin-left: 50px;
+    width: fit-content;
+}
+
+.glass{
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border: 1px solig rgba(255, 255, 255, 0.18);
+    border-radius: 32px;
+
+    width: 70%;
+    height: 540px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.menu{
+    float: right;
+    margin-right: 50px;
+    margin-top: 50px;
+    word-spacing: 20px;
+    font-weight: bold;
+}
